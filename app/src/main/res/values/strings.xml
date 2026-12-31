@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">AIO OS</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">VMs</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">QEMU Windows &amp; Linux Host • arm64-v8a</string>
+    <string name="home_new_vm">New VM</string>
+    <string name="home_host_status">Host Runtime</string>
+    <string name="home_binaries_ready">%1$d / %2$d QEMU binaries ready</string>
+    <string name="home_binaries_missing">QEMU binaries not bundled yet</string>
+    <string name="home_binaries_missing_desc">Android 10+ requires native libqemu-*.so binaries inside jniLibs/arm64-v8a/. Run scripts/build_qemu_android.sh locally and rebuild.</string>
+    <string name="home_empty_title">No Virtual Machines</string>
+    <string name="home_empty_desc">Tap New VM to select a Windows or Linux profile, inspect your own ISO image, and configure CPU, RAM, and virtual disk.</string>
+    <string name="home_ram_stat">RAM</string>
+    <string name="home_storage_stat">Free</string>
+    <string name="home_cpu_stat">Cores</string>
+    <string name="home_accel_tcg">TCG</string>
+    <string name="home_accel_kvm">KVM</string>
+
+    <!-- VM Actions & States -->
+    <string name="action_start">Start</string>
+    <string name="action_stop_vm">Stop</string>
+    <string name="action_shutdown">Shutdown</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_snapshot">Snapshot</string>
+    <string name="action_display">Console</string>
+    <string name="action_boot_iso">Boot ISO</string>
+    <string name="action_boot_disk">Boot Disk</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_create_vm">Create VM</string>
+    <string name="action_pick_iso">Select OS ISO (Windows / Linux)</string>
+    <string name="action_pick_floppy">Select Boot Floppy (.img)</string>
+    <string name="action_verify_sha">Compute &amp; Verify SHA-256</string>
+    <string name="action_export_logs">Export Log</string>
+    <string name="action_clear_logs">Clear</string>
+    <string name="action_download_source">Download Source Code</string>
+    <string name="action_download_source_desc">Saves reproducible AIO_OS_src.zip to your Downloads folder (secrets and keys excluded).</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+
+    <!-- Support Badges -->
+    <string name="status_tested">Tested</string>
+    <string name="status_experimental">Experimental</string>
+    <string name="status_not_working">Not working</string>
+
+    <!-- Wizard -->
+    <string name="wizard_title">New Virtual Machine</string>
+    <string name="wizard_step_os">1. OS Profile (Windows / Linux)</string>
+    <string name="wizard_step_iso">2. ISO Import &amp; Check</string>
+    <string name="wizard_step_hw">3. Hardware &amp; Storage</string>
+    <string name="wizard_step_review">4. Review &amp; Create</string>
+    <string name="wizard_filter_all">All</string>
+    <string name="wizard_filter_windows">Windows</string>
+    <string name="wizard_filter_linux">Linux</string>
+    <string name="wizard_vm_name">VM Name</string>
+    <string name="wizard_sha_hint">Optional expected SHA-256 hash</string>
+    <string name="wizard_iso_none">No ISO selected yet. Bring your own Windows or Linux ISO.</string>
+    <string name="wizard_iso_checking">Inspecting ISO9660 / UDF headers…</string>
+    <string name="wizard_win95_floppy_note">Windows 95 retail CDs are usually not bootable. Attach your own DOS/Win95 boot floppy image.</string>
+    <string name="wizard_win11_warning">Windows 11 requires UEFI, virtual TPM 2.0 (swtpm), and at least 4 GB RAM.</string>
+    <string name="wizard_ram_warning">Warning: Selected RAM leaves less than 1.5 GB free for Android.</string>
+    <string name="wizard_storage_warning">Warning: Selected disk size exceeds available free storage.</string>
+    <string name="wizard_arch_label">Architecture</string>
+    <string name="wizard_firmware_label">Firmware</string>
+    <string name="wizard_machine_label">Machine</string>
+    <string name="wizard_cpu_label">CPU Model</string>
+    <string name="wizard_ram_label">RAM (%1$d MB)</string>
+    <string name="wizard_cores_label">CPU Cores (%1$d)</string>
+    <string name="wizard_disk_label">Disk Size (%1$d GB qcow2)</string>
+    <string name="wizard_manual_override">Manual OS override</string>
+    <string name="wizard_next">Next</string>
+    <string name="wizard_prev">Previous</string>
+
+    <!-- Display / Console -->
+    <string name="display_title">VM Console</string>
+    <string name="display_vnc_loopback">Local VNC • 127.0.0.1:%1$d</string>
+    <string name="display_no_session">VM is stopped</string>
+    <string name="display_keyboard_toggle">Keys</string>
+    <string name="display_qemu_output">QEMU Output</string>
+    <string name="display_snapshots">Snapshots</string>
+    <string name="display_snapshot_name">Snapshot name</string>
+    <string name="display_no_snapshots">No snapshots saved yet.</string>
+    <string name="display_command_label">Launch command</string>
+    <string name="display_error_banner">Runtime Error (real output)</string>
+
+    <!-- Logs -->
+    <string name="logs_title">QEMU &amp; System Logs</string>
+    <string name="logs_empty">No logs recorded yet.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_hi">हिन्दी (Hindi)</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_vm_defaults">VM Runtime Defaults</string>
+    <string name="settings_audio">Enable emulated audio device</string>
+    <string name="settings_networking">User-mode networking (SLiRP)</string>
+    <string name="settings_keep_screen_on">Keep screen on in console</string>
+    <string name="settings_prefer_kvm">Prefer KVM if /dev/kvm accessible</string>
+    <string name="settings_vnc_fit">Scale VNC display to fit screen</string>
+    <string name="settings_native_dir">Native Library Directory</string>
+
+    <!-- About & Licenses -->
+    <string name="about_title">About &amp; Licenses</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_legal_title">Bring Your Own Media</string>
+    <string name="about_legal_body">AIO OS does not bundle, download, or provide Windows ISO files, product keys, or activation bypasses. Users supply their own licensed media. No Microsoft logos are used as app branding.</string>
+    <string name="about_gpl_title">QEMU &amp; GPLv2 Compliance</string>
+    <string name="about_gpl_body">QEMU (qemu-system-x86_64, i386, aarch64, qemu-img) is licensed under GPLv2. Build scripts (scripts/build_qemu_android.sh) and license notices are included inside the exported source archive.</string>
+    <string name="about_pocketnt_title">Architecture Note (PocketNT vs. QEMU)</string>
+    <string name="about_pocketnt_body">Unlike everettjf/PocketNT (which uses a user-mode NT kernel shim to run ARM64 Windows apps natively), AIO OS uses full-system QEMU emulation to boot full Windows 95–11 installation ISOs with BIOS/UEFI, virtual disks, and hardware isolation.</string>
+    <string name="about_binaries_title">Native Binary Inventory</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_vm">Virtual Machine Sessions</string>
+    <string name="notification_channel_vm_desc">Keeps an active QEMU virtual machine running in the foreground.</string>
+    <string name="notification_vm_title">AIO OS: %1$s</string>
+    <string name="notification_vm_running">QEMU VM session active on local loopback VNC</string>
+
+    <!-- Updates -->
+    <string name="settings_updates">App Updates</string>
+    <string name="settings_update_repo">GitHub repository (owner/repo)</string>
+    <string name="settings_update_auto">Auto-check updates on launch</string>
+    <string name="action_check_updates">Check Updates</string>
+    <string name="action_save_repo">Save</string>
+    <string name="update_dialog_title">Update Available</string>
+    <string name="update_dialog_version">Current: %1$s → New: %2$s</string>
+    <string name="update_dialog_downloading">Downloading update… %1$d%%</string>
+    <string name="update_dialog_button">Update</string>
+    <string name="update_dialog_later">Later</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Delete VM?</string>
+    <string name="dialog_delete_body">This removes \"%1$s\", its snapshots, and its virtual disk file.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "AIO OS",
+  "description": "Windows full-system emulator host for Android powered by QEMU with ISO integrity checking, VM profiles, local VNC display, and source export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

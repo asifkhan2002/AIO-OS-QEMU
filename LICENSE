@@ -1,0 +1,40 @@
+AIO OS Third-Party Licenses and Notices
+=======================================
+
+1. GNU General Public License, Version 2 (GPLv2) — QEMU
+-------------------------------------------------------
+QEMU (qemu-system-x86_64, qemu-system-i386, qemu-system-aarch64, qemu-img)
+is licensed under the GNU General Public License version 2 (GPL-2.0-only).
+Website: https://www.qemu.org/
+Source:  https://gitlab.com/qemu-project/qemu
+
+When distributing binaries of AIO OS containing compiled QEMU libraries,
+you MUST provide the exact corresponding source code and build scripts
+(see scripts/build_qemu_android.sh) in compliance with GPLv2 Section 3.
+
+Full GPLv2 text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+
+2. Supporting Libraries for QEMU Builds
+---------------------------------------
+- GLib (LGPLv2.1+)
+- Pixman (MIT)
+- libffi (MIT)
+- PCRE2 (BSD-3-Clause)
+- zlib (zlib License)
+- libslirp (BSD-3-Clause)
+- swtpm / libtpms (BSD-3-Clause) — optional, for Windows 11 vTPM 2.0
+- SeaBIOS (LGPLv3) & EDK2 / OVMF / AAVMF (BSD-2-Clause-Patent)
+
+3. Android & Kotlin Dependencies
+--------------------------------
+- AndroidX / Jetpack Compose / Room / DataStore / Navigation (Apache License 2.0)
+- Kotlin & Kotlinx Coroutines (Apache License 2.0)
+- Bundled Fonts: Space Grotesk, Inter, JetBrains Mono (SIL Open Font License 1.1)
+
+4. Architectural References Studied
+-----------------------------------
+- everettjf/PocketNT (https://github.com/everettjf/PocketNT) — studied solely
+  to compare user-mode NT kernel execution against full-system QEMU emulation.
+  No PocketNT code is copied into AIO OS.
+- Limbo PC Emulator / Vectras VM — architectural reference for executing
+  libqemu-*.so from nativeLibraryDir with local VNC display on Android 10+.

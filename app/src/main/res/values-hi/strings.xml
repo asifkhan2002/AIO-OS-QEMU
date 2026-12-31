@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">AIO OS</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">VM</string>
+    <string name="nav_logs">लॉग</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    <string name="nav_about">परिचय</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">QEMU Windows और Linux होस्ट • arm64-v8a</string>
+    <string name="home_new_vm">नया VM</string>
+    <string name="home_host_status">होस्ट रनटाइम</string>
+    <string name="home_binaries_ready">%1$d / %2$d QEMU बाइनरी तैयार</string>
+    <string name="home_binaries_missing">QEMU बाइनरी अभी बंडल नहीं हैं</string>
+    <string name="home_binaries_missing_desc">Android 10+ में jniLibs/arm64-v8a/ के अंदर libqemu-*.so आवश्यक है। scripts/build_qemu_android.sh चलाएँ और APK फिर से बनाएँ।</string>
+    <string name="home_empty_title">कोई वर्चुअल मशीन नहीं</string>
+    <string name="home_empty_desc">Windows या Linux प्रोफ़ाइल चुनने, अपनी ISO जाँचने और CPU, RAM व डिस्क सेट करने के लिए नया VM दबाएँ।</string>
+    <string name="home_ram_stat">RAM</string>
+    <string name="home_storage_stat">खाली जगह</string>
+    <string name="home_cpu_stat">कोर</string>
+    <string name="home_accel_tcg">TCG</string>
+    <string name="home_accel_kvm">KVM</string>
+
+    <!-- VM Actions & States -->
+    <string name="action_start">चालू करें</string>
+    <string name="action_stop_vm">रोकें</string>
+    <string name="action_shutdown">शटडाउन</string>
+    <string name="action_delete">हटाएँ</string>
+    <string name="action_snapshot">स्नैपशॉट</string>
+    <string name="action_display">कंसोल</string>
+    <string name="action_boot_iso">ISO से बूट</string>
+    <string name="action_boot_disk">डिस्क से बूट</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_create_vm">VM बनाएँ</string>
+    <string name="action_pick_iso">OS ISO चुनें (Windows / Linux)</string>
+    <string name="action_pick_floppy">बूट फ़्लॉपी (.img) चुनें</string>
+    <string name="action_verify_sha">SHA-256 जाँचें</string>
+    <string name="action_export_logs">लॉग एक्सपोर्ट</string>
+    <string name="action_clear_logs">साफ़ करें</string>
+    <string name="action_download_source">सोर्स कोड डाउनलोड करें</string>
+    <string name="action_download_source_desc">Downloads फ़ोल्डर में AIO_OS_src.zip सहेजता है (कुंजियाँ और सीक्रेट शामिल नहीं)।</string>
+    <string name="action_refresh">रिफ्रेश</string>
+    <string name="action_back">वापस</string>
+    <string name="action_close">बंद करें</string>
+
+    <!-- Support Badges -->
+    <string name="status_tested">परीक्षित</string>
+    <string name="status_experimental">प्रायोगिक</string>
+    <string name="status_not_working">काम नहीं करता</string>
+
+    <!-- Wizard -->
+    <string name="wizard_title">नई वर्चुअल मशीन</string>
+    <string name="wizard_step_os">1. OS प्रोफ़ाइल (Windows / Linux)</string>
+    <string name="wizard_step_iso">2. ISO इम्पोर्ट व जाँच</string>
+    <string name="wizard_step_hw">3. हार्डवेयर व स्टोरेज</string>
+    <string name="wizard_step_review">4. समीक्षा व निर्माण</string>
+    <string name="wizard_filter_all">सभी</string>
+    <string name="wizard_filter_windows">Windows</string>
+    <string name="wizard_filter_linux">Linux</string>
+    <string name="wizard_vm_name">VM नाम</string>
+    <string name="wizard_sha_hint">वैकल्पिक SHA-256 हैश</string>
+    <string name="wizard_iso_none">कोई ISO नहीं चुनी गई। अपनी Windows या Linux ISO चुनें।</string>
+    <string name="wizard_iso_checking">ISO9660 / UDF हेडर जाँचे जा रहे हैं…</string>
+    <string name="wizard_win95_floppy_note">Windows 95 CD सामान्यतः बूटेबल नहीं होती। अपनी DOS/Win95 बूट फ़्लॉपी इमेज जोड़ें।</string>
+    <string name="wizard_win11_warning">Windows 11 के लिए UEFI, वर्चुअल TPM 2.0 (swtpm) और कम से कम 4 GB RAM चाहिए।</string>
+    <string name="wizard_ram_warning">चेतावनी: चुनी गई RAM से Android के लिए 1.5 GB से कम बचेगा।</string>
+    <string name="wizard_storage_warning">चेतावनी: चुनी गई डिस्क साइज खाली स्टोरेज से अधिक है।</string>
+    <string name="wizard_arch_label">आर्किटेक्चर</string>
+    <string name="wizard_firmware_label">फ़र्मवेयर</string>
+    <string name="wizard_machine_label">मशीन</string>
+    <string name="wizard_cpu_label">CPU मॉडल</string>
+    <string name="wizard_ram_label">RAM (%1$d MB)</string>
+    <string name="wizard_cores_label">CPU कोर (%1$d)</string>
+    <string name="wizard_disk_label">डिस्क साइज (%1$d GB qcow2)</string>
+    <string name="wizard_manual_override">मैन्युअल OS चयन</string>
+    <string name="wizard_next">आगे</string>
+    <string name="wizard_prev">पीछे</string>
+
+    <!-- Display / Console -->
+    <string name="display_title">VM कंसोल</string>
+    <string name="display_vnc_loopback">लोकल VNC • 127.0.0.1:%1$d</string>
+    <string name="display_no_session">VM बंद है</string>
+    <string name="display_keyboard_toggle">कुंजियाँ</string>
+    <string name="display_qemu_output">QEMU आउटपुट</string>
+    <string name="display_snapshots">स्नैपशॉट</string>
+    <string name="display_snapshot_name">स्नैपशॉट नाम</string>
+    <string name="display_no_snapshots">अभी कोई स्नैपशॉट नहीं है।</string>
+    <string name="display_command_label">लॉन्च कमांड</string>
+    <string name="display_error_banner">रनटाइम त्रुटि (वास्तविक आउटपुट)</string>
+
+    <!-- Logs -->
+    <string name="logs_title">QEMU और सिस्टम लॉग</string>
+    <string name="logs_empty">अभी कोई लॉग दर्ज नहीं है।</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_hi">हिन्दी (Hindi)</string>
+    <string name="settings_theme">थीम</string>
+    <string name="settings_theme_dark">डार्क</string>
+    <string name="settings_theme_light">लाइट</string>
+    <string name="settings_theme_system">सिस्टम</string>
+    <string name="settings_vm_defaults">VM रनटाइम डिफ़ॉल्ट</string>
+    <string name="settings_audio">ऑडियो डिवाइस सक्षम करें</string>
+    <string name="settings_networking">यूज़र-मोड नेटवर्किंग (SLiRP)</string>
+    <string name="settings_keep_screen_on">कंसोल में स्क्रीन चालू रखें</string>
+    <string name="settings_prefer_kvm">/dev/kvm मिलने पर KVM उपयोग करें</string>
+    <string name="settings_vnc_fit">VNC डिस्प्ले को स्क्रीन पर फ़िट करें</string>
+    <string name="settings_native_dir">नेटिव लाइब्रेरी निर्देशिका</string>
+
+    <!-- About & Licenses -->
+    <string name="about_title">परिचय और लाइसेंस</string>
+    <string name="about_version">संस्करण %1$s</string>
+    <string name="about_legal_title">अपनी मीडिया स्वयं लाएँ</string>
+    <string name="about_legal_body">AIO OS किसी भी Windows ISO, प्रोडक्ट कुंजी या एक्टिवेशन बायपास को शामिल या डाउनलोड नहीं करता। उपयोगकर्ता अपनी लाइसेंस वाली मीडिया प्रदान करते हैं।</string>
+    <string name="about_gpl_title">QEMU और GPLv2 अनुपालन</string>
+    <string name="about_gpl_body">QEMU (qemu-system-x86_64, i386, aarch64, qemu-img) GPLv2 के अंतर्गत लाइसेंस प्राप्त है। बिल्ड स्क्रिप्ट और लाइसेंस नोटिस सोर्स आर्काइव में शामिल हैं।</string>
+    <string name="about_pocketnt_title">आर्किटेक्चर नोट (PocketNT बनाम QEMU)</string>
+    <string name="about_pocketnt_body">everettjf/PocketNT (यूज़र-मोड NT कर्नेल शिम) के विपरीत, AIO OS पूर्ण Windows 95–11 ISO बूट करने के लिए QEMU फुल-सिस्टम इम्यूलेशन का उपयोग करता है।</string>
+    <string name="about_binaries_title">नेटिव बाइनरी सूची</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_vm">वर्चुअल मशीन सत्र</string>
+    <string name="notification_channel_vm_desc">सक्रिय QEMU वर्चुअल मशीन को फ़ोरग्राउंड में चलाए रखता है।</string>
+    <string name="notification_vm_title">AIO OS: %1$s</string>
+    <string name="notification_vm_running">लोकल लूपबैक VNC पर QEMU VM सक्रिय है</string>
+
+    <!-- Updates -->
+    <string name="settings_updates">ऐप अपडेट</string>
+    <string name="settings_update_repo">GitHub रिपॉजिटरी (owner/repo)</string>
+    <string name="settings_update_auto">ऐप खोलने पर अपडेट अपने-आप जाँचें</string>
+    <string name="action_check_updates">अपडेट जाँचें</string>
+    <string name="action_save_repo">सहेजें</string>
+    <string name="update_dialog_title">नया अपडेट उपलब्ध है</string>
+    <string name="update_dialog_version">वर्तमान: %1$s → नया: %2$s</string>
+    <string name="update_dialog_downloading">अपडेट डाउनलोड हो रहा है… %1$d%%</string>
+    <string name="update_dialog_button">अपडेट</string>
+    <string name="update_dialog_later">बाद में</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">VM हटाएँ?</string>
+    <string name="dialog_delete_body">यह \"%1$s\", इसके स्नैपशॉट और वर्चुअल डिस्क फ़ाइल को हटा देगा।</string>
+</resources>
