@@ -52,7 +52,7 @@ object ExportUtils {
             val fileName = "aio_os_logs_$stamp.txt"
             val fmt = SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS", Locale.US)
             val content = buildString {
-                appendLine("=== AIO OS QEMU & Diagnostic Log ===")
+                appendLine("=== AIO QEMU & Diagnostic Log ===")
                 appendLine("Entries: ${logs.size}")
                 appendLine()
                 logs.forEach { entry ->

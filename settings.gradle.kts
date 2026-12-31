@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "AIO OS"
+rootProject.name = "AIO"
 
 include(":app")

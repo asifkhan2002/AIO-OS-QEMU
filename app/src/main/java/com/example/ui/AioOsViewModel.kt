@@ -107,7 +107,7 @@ class AioOsViewModel(private val app: AioOsApplication) : AndroidViewModel(app) 
             repo.log(
                 "INFO",
                 "Host",
-                "AIO OS initialized on ${_diagnostics.value.deviceModel} (Android ${_diagnostics.value.androidVersion}, ABIs=${_diagnostics.value.supportedAbis.joinToString()})"
+                "AIO initialized on ${_diagnostics.value.deviceModel} (Android ${_diagnostics.value.androidVersion}, ABIs=${_diagnostics.value.supportedAbis.joinToString()})"
             )
             val missingCount = _diagnostics.value.binaries.count { !it.exists }
             if (missingCount > 0) {
@@ -440,7 +440,7 @@ class AioOsViewModel(private val app: AioOsApplication) : AndroidViewModel(app) 
                     val msg = if (started.getOrNull() == true) {
                         "Installer opened for ${release.tagName}."
                     } else {
-                        "Enable 'Install unknown apps' for AIO OS, then tap Update again."
+                        "Enable 'Install unknown apps' for AIO, then tap Update again."
                     }
                     _updateState.value = UpdateUiState(
                         availableRelease = if (started.getOrNull() == true) null else release,

@@ -632,7 +632,7 @@ fun VmDisplayScreen(
                                         onClick = {
                                             val cm = context.getSystemService(android.content.ClipboardManager::class.java)
                                             val clip = android.content.ClipData.newPlainText(
-                                                "AIO OS Error",
+                                                "AIO Error",
                                                 "${thisVmError.title}\n${thisVmError.detail}\n\nCommand:\n${thisVmError.commandPreview}"
                                             )
                                             cm?.setPrimaryClip(clip)

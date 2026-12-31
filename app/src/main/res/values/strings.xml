@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">AIO OS</string>
+    <string name="app_name">AIO</string>
 
     <!-- Navigation -->
     <string name="nav_home">VMs</string>
@@ -115,17 +115,17 @@
     <string name="about_title">About &amp; Licenses</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_legal_title">Bring Your Own Media</string>
-    <string name="about_legal_body">AIO OS does not bundle, download, or provide Windows ISO files, product keys, or activation bypasses. Users supply their own licensed media. No Microsoft logos are used as app branding.</string>
+    <string name="about_legal_body">AIO does not bundle, download, or provide Windows ISO files, product keys, or activation bypasses. Users supply their own licensed media. No Microsoft logos are used as app branding.</string>
     <string name="about_gpl_title">QEMU &amp; GPLv2 Compliance</string>
     <string name="about_gpl_body">QEMU (qemu-system-x86_64, i386, aarch64, qemu-img) is licensed under GPLv2. Build scripts (scripts/build_qemu_android.sh) and license notices are included inside the exported source archive.</string>
     <string name="about_pocketnt_title">Architecture Note (PocketNT vs. QEMU)</string>
-    <string name="about_pocketnt_body">Unlike everettjf/PocketNT (which uses a user-mode NT kernel shim to run ARM64 Windows apps natively), AIO OS uses full-system QEMU emulation to boot full Windows 95–11 installation ISOs with BIOS/UEFI, virtual disks, and hardware isolation.</string>
+    <string name="about_pocketnt_body">Unlike everettjf/PocketNT (which uses a user-mode NT kernel shim to run ARM64 Windows apps natively), AIO uses full-system QEMU emulation to boot full Windows 95–11 installation ISOs with BIOS/UEFI, virtual disks, and hardware isolation.</string>
     <string name="about_binaries_title">Native Binary Inventory</string>
 
     <!-- Notification -->
     <string name="notification_channel_vm">Virtual Machine Sessions</string>
     <string name="notification_channel_vm_desc">Keeps an active QEMU virtual machine running in the foreground.</string>
-    <string name="notification_vm_title">AIO OS: %1$s</string>
+    <string name="notification_vm_title">AIO: %1$s</string>
     <string name="notification_vm_running">QEMU VM session active on local loopback VNC</string>
 
     <!-- Updates -->

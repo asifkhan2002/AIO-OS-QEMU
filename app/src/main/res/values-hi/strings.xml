@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">AIO OS</string>
+    <string name="app_name">AIO</string>
 
     <!-- Navigation -->
     <string name="nav_home">VM</string>
@@ -115,17 +115,17 @@
     <string name="about_title">परिचय और लाइसेंस</string>
     <string name="about_version">संस्करण %1$s</string>
     <string name="about_legal_title">अपनी मीडिया स्वयं लाएँ</string>
-    <string name="about_legal_body">AIO OS किसी भी Windows ISO, प्रोडक्ट कुंजी या एक्टिवेशन बायपास को शामिल या डाउनलोड नहीं करता। उपयोगकर्ता अपनी लाइसेंस वाली मीडिया प्रदान करते हैं।</string>
+    <string name="about_legal_body">AIO किसी भी Windows ISO, प्रोडक्ट कुंजी या एक्टिवेशन बायपास को शामिल या डाउनलोड नहीं करता। उपयोगकर्ता अपनी लाइसेंस वाली मीडिया प्रदान करते हैं।</string>
     <string name="about_gpl_title">QEMU और GPLv2 अनुपालन</string>
     <string name="about_gpl_body">QEMU (qemu-system-x86_64, i386, aarch64, qemu-img) GPLv2 के अंतर्गत लाइसेंस प्राप्त है। बिल्ड स्क्रिप्ट और लाइसेंस नोटिस सोर्स आर्काइव में शामिल हैं।</string>
     <string name="about_pocketnt_title">आर्किटेक्चर नोट (PocketNT बनाम QEMU)</string>
-    <string name="about_pocketnt_body">everettjf/PocketNT (यूज़र-मोड NT कर्नेल शिम) के विपरीत, AIO OS पूर्ण Windows 95–11 ISO बूट करने के लिए QEMU फुल-सिस्टम इम्यूलेशन का उपयोग करता है।</string>
+    <string name="about_pocketnt_body">everettjf/PocketNT (यूज़र-मोड NT कर्नेल शिम) के विपरीत, AIO पूर्ण Windows 95–11 ISO बूट करने के लिए QEMU फुल-सिस्टम इम्यूलेशन का उपयोग करता है।</string>
     <string name="about_binaries_title">नेटिव बाइनरी सूची</string>
 
     <!-- Notification -->
     <string name="notification_channel_vm">वर्चुअल मशीन सत्र</string>
     <string name="notification_channel_vm_desc">सक्रिय QEMU वर्चुअल मशीन को फ़ोरग्राउंड में चलाए रखता है।</string>
-    <string name="notification_vm_title">AIO OS: %1$s</string>
+    <string name="notification_vm_title">AIO: %1$s</string>
     <string name="notification_vm_running">लोकल लूपबैक VNC पर QEMU VM सक्रिय है</string>
 
     <!-- Updates -->
